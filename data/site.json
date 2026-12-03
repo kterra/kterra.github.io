@@ -18,7 +18,7 @@
     "tagline": "Technical Researcher | Algorithmic Auditing & Computational Social Science",
     "affiliation": "PUC-SP (TIDD) • CAPES Fellow",
     "location": "Paris Area, France",
-    "avatar": "/static/img/avatar.jpg",
+    "avatar": "/static/img/avatar.jpg?v=2",
     "avatar_alt": "Kizzy Terra portrait",
     "links": [
       { "label": "CV (PDF)", "href": "/static/files/CV_Kizzy_Terra.pdf", "icon": "file", "external": false },
@@ -31,7 +31,7 @@
   },
   "bio_paragraphs": [
     "I am a Brazilian Computer Engineer, Data Scientist, and PhD Candidate in Technologies of Intelligence and Digital Design (TIDD) at PUC-SP (CAPES Fellow), currently based in the Paris area (Palaiseau, France). My work sits at the intersection of <strong>algorithmic auditing</strong>, <strong>public-interest data science</strong>, and <strong>accessible technology education</strong>.",
-    "With more than 10 years of experience across Python, computational analysis, and data engineering, I have worked in public-policy and economic research institutions (IPEA, IBRE-FGV, Rio de Janeiro City Council), industry (CyberLabs), and higher education—most recently as full-time Computer Science faculty at <strong>Inteli</strong> and visiting instructor in <strong>IDP's MBA in Data Journalism</strong>. I hold a B.Sc. in Computer Engineering from <strong>IME</strong> (including an exchange at <strong>USMA West Point</strong>) and an M.Sc. in Applied Mathematics from <strong>FGV</strong>."
+    "With more than 12 years of experience across Python, computational analysis, and data engineering, I have worked in public-policy and economic research institutions (IPEA, IBRE-FGV, Rio de Janeiro City Council), industry (CyberLabs), and higher education—most recently as full-time Computer Science faculty at <strong>Inteli</strong> and visiting instructor in <strong>IDP's MBA in Data Journalism</strong>. I hold a B.Sc. in Computer Engineering from <strong>IME</strong> (including an exchange at <strong>USMA West Point</strong>) and an M.Sc. in Applied Mathematics from <strong>FGV</strong>."
   ],
   "research_interests": [
     {
