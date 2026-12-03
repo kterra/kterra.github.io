@@ -2,7 +2,7 @@
   "site_url": "https://kterra.github.io",
   "title": "Kizzy Terra",
   "brand_badge": "TIDD • PUC-SP",
-  "description": "Senior Technical Researcher & PhD Candidate auditing LLMs, search transparency, and algorithmic accountability.",
+  "description": "Technical Researcher, Speaker & PhD Candidate auditing LLMs, search transparency, and algorithmic accountability.",
   "author": "Kizzy Terra",
   "footer_note": "Built with an explicit Python static site generator.",
   "nav": [
@@ -15,7 +15,7 @@
   ],
   "hero": {
     "name": "Kizzy Terra",
-    "tagline": "Technical Researcher | Algorithmic Auditing & Computational Social Science",
+    "tagline": "Technical Researcher & Speaker | Algorithmic Auditing & Computational Social Science",
     "affiliation": "PUC-SP (TIDD) • CAPES Fellow",
     "location": "Paris Area, France",
     "avatar": "/static/img/avatar.jpg?v=2",
@@ -30,8 +30,8 @@
     ]
   },
   "bio_paragraphs": [
-    "I am a Brazilian Computer Engineer, Data Scientist, and PhD Candidate in Technologies of Intelligence and Digital Design (TIDD) at PUC-SP (CAPES Fellow), currently based in the Paris area (Palaiseau, France). My work sits at the intersection of <strong>algorithmic auditing</strong>, <strong>public-interest data science</strong>, and <strong>accessible technology education</strong>.",
-    "With more than 12 years of experience across Python, computational analysis, and data engineering, I have worked in public-policy and economic research institutions (IPEA, IBRE-FGV, Rio de Janeiro City Council), industry (CyberLabs), and higher education—most recently as full-time Computer Science faculty at <strong>Inteli</strong> and visiting instructor in <strong>IDP's MBA in Data Journalism</strong>. I hold a B.Sc. in Computer Engineering from <strong>IME</strong> (including an exchange at <strong>USMA West Point</strong>) and an M.Sc. in Applied Mathematics from <strong>FGV</strong>."
+    "I am a Brazilian Computer Engineer, Data Scientist, Speaker, and PhD Candidate in Technologies of Intelligence and Digital Design (TIDD) at PUC-SP (CAPES Fellow), currently based in the Paris area (Palaiseau, France). My work sits at the intersection of <strong>algorithmic auditing</strong>, <strong>public-interest data science</strong>, and <strong>accessible technology education</strong>.",
+    "With more than 10 years of experience across Python, computational analysis, and data engineering, I have worked in public-policy and economic research institutions (IPEA, IBRE-FGV, Rio de Janeiro City Council), industry (CyberLabs), and higher education—most recently as full-time Computer Science faculty at <strong>Inteli</strong> and visiting instructor in <strong>IDP's MBA in Data Journalism</strong>. I hold a B.Sc. in Computer Engineering from <strong>IME</strong> (including an exchange at <strong>USMA West Point</strong>) and an M.Sc. in Applied Mathematics from <strong>FGV</strong>."
   ],
   "research_interests": [
     {
@@ -47,7 +47,7 @@
       "description": "Building open-data transparency tools, training journalists and underrepresented groups in data analysis, and bridging technical findings with policy debates and broad public communication."
     }
   ],
-  "outreach": "Outside formal academic research, I co-founded <strong>Programação Dinâmica</strong>, one of Brazil's leading Data Science and AI educational channels (<strong>230,000+ subscribers</strong>, <strong>9M+ views</strong>), and co-founded <strong>Alforriah</strong>, a mentoring movement centered on ethics, algorithmic accountability, and diversity. I have also taught data analysis for Black women at <strong>PretaLab</strong> and regularly engage in public debates on AI governance—from the <strong>10th Brazil Forum UK at the University of Oxford</strong> to interviews with leading researchers such as <strong>Dr. Abeba Birhane</strong>.",
+  "outreach": "Outside formal academic research, I co-founded <a href=\"https://www.youtube.com/programacaodinamica\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Programação Dinâmica</strong></a>, one of Brazil's leading Data Science and AI educational channels (<strong>230,000+ subscribers</strong>, <strong>9M+ views</strong>), and co-founded <strong>Alforriah</strong>, a mentoring movement centered on ethics, algorithmic accountability, and diversity. I have also taught data analysis for Black women at <strong>PretaLab</strong> and regularly engage in public debates on AI governance—from the <a href=\"https://youtu.be/yfP30_zqNEc\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>10th Brazil Forum UK at the University of Oxford</strong></a> to <a href=\"https://www.youtube.com/live/T0gIVcax5rk\" target=\"_blank\" rel=\"noopener noreferrer\">interviews with leading researchers such as <strong>Dr. Abeba Birhane</strong></a>.",
   "footer_links": [
     { "label": "LinkedIn", "href": "https://www.linkedin.com/in/kizzyterra/" },
     { "label": "YouTube", "href": "http://bit.ly/pgdata1" },
