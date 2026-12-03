@@ -1,0 +1,66 @@
+[
+  {
+    "date": "2026-11",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "title": "PhD Qualification Exam Passed & Preprint Completed",
+    "url": "/publications/",
+    "description": "Passed the doctoral qualification examination at TIDD/PUC-SP (18 Nov 2026) with an external algorithmic audit of query fan-out across OpenAI, Anthropic, Google, and DeepSeek APIs."
+  },
+  {
+    "date": "2026-07",
+    "category": "award",
+    "category_label": "Award",
+    "title": "Pensadores de Futuros Award & YouTube Educação Digital Finalist",
+    "url": "/media/",
+    "description": "Honored with the Pensadores de Futuros Award (Futuros Possíveis) and named finalist for the YouTube Educação Digital Award."
+  },
+  {
+    "date": "2026-06",
+    "category": "policy",
+    "category_label": "Policy Talk",
+    "title": "Speaker at Fórum da RNP in Brasília",
+    "url": "https://telesintese.com.br/forum-da-rnp-discutira-soberania-digital-ia-e-infraestrutura-em-brasilia/",
+    "description": "Invited to discuss digital sovereignty, artificial intelligence, and public research infrastructure at RNP's national forum."
+  },
+  {
+    "date": "2025-06",
+    "category": "policy",
+    "category_label": "Oxford Panel",
+    "title": "Panelist at 10th Brazil Forum UK (University of Oxford)",
+    "url": "https://youtu.be/yfP30_zqNEc",
+    "description": "Spoke on regulating artificial intelligence between sovereignty and rights alongside Justice Luís Roberto Barroso (then-President of Brazil's Supreme Federal Court)."
+  },
+  {
+    "date": "2024-12",
+    "category": "interview",
+    "category_label": "Interview",
+    "title": "Interviewed Dr. Abeba Birhane at PrograMaria Summit",
+    "url": "https://www.youtube.com/live/T0gIVcax5rk",
+    "description": "Hosted a live conversation with Dr. Abeba Birhane on algorithmic accountability, dataset auditing, and AI ethics."
+  },
+  {
+    "date": "2024-01",
+    "category": "career",
+    "category_label": "Faculty",
+    "title": "Joined Inteli as Full-Time Professor of Computer Science",
+    "url": "/teaching/",
+    "description": "Served through May 2025 teaching ML/Python, web engineering, and IoT in a Project-Based Learning model with NGOs and public partners, plus capstone supervision."
+  },
+  {
+    "date": "2023-02",
+    "category": "career",
+    "category_label": "PhD",
+    "title": "Started PhD in Technologies of Intelligence & Digital Design (PUC-SP)",
+    "url": "/publications/",
+    "description": "Awarded CAPES doctoral fellowship to investigate AI systems, search transparency, and computing competencies."
+  },
+  {
+    "date": "2022-02",
+    "category": "award",
+    "category_label": "Recognition",
+    "title": "LinkedIn Top Voices Next Gen & YouTube Black Voices Fund",
+    "url": null,
+    "description": "Recognized by LinkedIn and YouTube for impact in technology, data science education, and algorithmic literacy."
+  }
+]

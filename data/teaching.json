@@ -1,0 +1,50 @@
+[
+  {
+    "year": 2026,
+    "title": "Python for Data — Intermediate Training Cycle 15",
+    "role": "Instructor",
+    "institution": "PretaLab",
+    "period": "2026",
+    "description": "Applied Python data-analysis training cohort designed to expand access and career readiness for Black women entering technology and data roles."
+  },
+  {
+    "year": 2025,
+    "title": "Python for Data — Intermediate Training Cycle 14",
+    "role": "Instructor",
+    "institution": "PretaLab",
+    "period": "2025",
+    "description": "Hands-on instruction in data manipulation, exploratory analysis, and Python workflows for Black women transitioning into data science."
+  },
+  {
+    "year": 2025,
+    "title": "Undergraduate Computing Curriculum (PBL) & Capstone Supervision",
+    "role": "Professor of Computer Science (Full-Time)",
+    "institution": "Inteli — Institute of Technology and Leadership",
+    "period": "Jan 2024 – May 2025",
+    "description": "Taught 1st-year core modules across five computing degrees and 3rd-year Computer Engineering in a Project-Based Learning model (10-week real-world projects for NGOs, public agencies, startups, and enterprises). Covered Predictive AI & ML (Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Plotly), Full-Stack Web Apps (PostgreSQL, JavaScript, Sails.js), IoT (C++, ESP32/Arduino), and Immersive Experiences, plus 4th-year TCC capstone supervision."
+  },
+  {
+    "year": 2023,
+    "title": "Data Design & Visualization: Theory and Practice I & II (MBA in Data Journalism)",
+    "role": "Visiting Professor",
+    "institution": "IDP — Brazilian Institute of Teaching, Development and Research",
+    "period": "Nov–Dec 2023 (also Feb–Apr 2022 & 2021)",
+    "description": "Co-designed and taught graduate-level data visualization and Python coursework for journalists and data practitioners, and advised the investigative capstone monograph \"Brumadinho 4 anos depois\" (2022)."
+  },
+  {
+    "year": 2022,
+    "title": "SQL for Data Analysis & Python Data Analysis",
+    "role": "Co-Founder & Lead Instructor",
+    "institution": "Programação Dinâmica",
+    "period": "2019 – Present",
+    "description": "Created open-access and cohort-based courses in SQL (with interactive Lab SQL exercises), Python for data analysis, machine learning, and data visualization, reaching millions of learners across Brazil."
+  },
+  {
+    "year": 2016,
+    "title": "Linear Algebra (M.Sc. in Mathematical Modeling)",
+    "role": "Teaching Assistant",
+    "institution": "EMAp / Fundação Getulio Vargas (FGV)",
+    "period": "Mar – May 2016",
+    "description": "Assisted graduate instruction, office hours, exercise sessions, and grading in Linear Algebra."
+  }
+]

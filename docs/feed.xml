@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Kizzy Terra</title>
+  <link>https://kterra.github.io/</link>
+  <description>Senior Technical Researcher &amp; PhD Candidate auditing LLMs, search transparency, and algorithmic accountability.</description>
+  <lastBuildDate>Thu, 03 Dec 2026 11:05:40 +0000</lastBuildDate>
+  <item>
+    <title>Auditing Query Fan-Out from the Outside: What LLM APIs Hide About Web Search</title>
+    <link>https://kterra.github.io/blog/2026-11-auditing-query-fan-out/</link>
+    <guid>https://kterra.github.io/blog/2026-11-auditing-query-fan-out/</guid>
+    <description>When a web-search-enabled LLM answers a question, it quietly rewrites the user&#x27;s prompt into derived queries. Here is what we learned auditing OpenAI, Anthropic, Google, and DeepSeek from the outside for US$22.61.</description>
+  </item>
+</channel>
+</rss>

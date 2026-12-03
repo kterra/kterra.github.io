@@ -1,0 +1,57 @@
+[
+  {
+    "year": 2026,
+    "title": "Auditing Query Fan-Out from the Outside: Derived Queries, Sources, and Observability in Four Web-Search-Enabled LLM APIs",
+    "authors": [
+      { "name": "Kizzy Terra", "me": true },
+      { "name": "Diogo Cortiz", "me": false }
+    ],
+    "venue": "Technical Report / arXiv Preprint (v1, November 2026)",
+    "award": "PhD Qualification Exam (PUC-SP)",
+    "abstract": "When a web-search-enabled LLM answers a question, it formulates derived queries hidden from the user. We propose a seven-principle approach for the external audit of query fan-out through public APIs and apply it across 960 paired calls to OpenAI, Anthropic, Google, and DeepSeek in Brazilian Portuguese and English (BR vs. US simulated user origin). Only 9% of 2,015 derived queries match the user's literal prompt; observability is uneven (3 to 9 of 13 dimensions exposed); and the full audit cost US$22.61 with no provider agreements.",
+    "links": [
+      { "label": "Preprint (arXiv pending)", "href": "#" }
+    ],
+    "bibtex": "@misc{terra2026fanout,\n  title={Auditing Query Fan-Out from the Outside: Derived Queries, Sources, and Observability in Four Web-Search-Enabled LLM APIs},\n  author={Terra, Kizzy and Cortiz, Diogo},\n  year={2026},\n  note={Doctoral technical report, TIDD, PUC-SP (Qualification Examination, November 2026)}\n}"
+  },
+  {
+    "year": 2023,
+    "title": "IA Generativa: técnicas, oportunidades e os desafios de autoria",
+    "authors": [
+      { "name": "Diogo Cortiz", "me": false },
+      { "name": "Júlia Oliveira", "me": false },
+      { "name": "Kizzy Terra", "me": true }
+    ],
+    "venue": "Revista da ABPI (Associação Brasileira da Propriedade Intelectual), v. 1, pp. 7–16",
+    "award": null,
+    "abstract": "Peer-reviewed analysis of generative AI architectures, practical opportunities, and emerging authorship, copyright, and attribution challenges across synthetic media and language systems.",
+    "links": [],
+    "bibtex": "@article{cortiz2023iagenerativa,\n  title={IA Generativa: t{\\'e}cnicas, oportunidades e os desafios de autoria},\n  author={Cortiz, Diogo and Oliveira, J{\\'u}lia and Terra, Kizzy},\n  journal={Revista da ABPI},\n  volume={1},\n  pages={7--16},\n  year={2023}\n}"
+  },
+  {
+    "year": 2021,
+    "title": "Navegando nas redes sociais & A dimensão digital do mundo e suas linguagens (Book Chapters)",
+    "authors": [
+      { "name": "Kizzy F. T. F. Paz", "me": true },
+      { "name": "Hallison Paz", "me": false }
+    ],
+    "venue": "Itinerários Formativos: Linguagens e suas Tecnologias, Vol. 3 — Editora FTD (pp. 8–37 & 134–161)",
+    "award": null,
+    "abstract": "Two educational chapters examining how digital platforms, social networks, and algorithmic architectures shape language, information circulation, and citizenship.",
+    "links": [],
+    "bibtex": "@incollection{paz2021digital,\n  title={A dimens{\\~a}o digital do mundo e suas linguagens; Navegando nas redes sociais},\n  author={Paz, Kizzy F. T. F. and Paz, Hallison},\n  booktitle={Itiner{\\'a}rios Formativos: Linguagens e suas Tecnologias},\n  volume={3},\n  pages={8--37, 134--161},\n  publisher={FTD},\n  year={2021}\n}"
+  },
+  {
+    "year": 2017,
+    "title": "Reconstrução de curvas isócronas e sua aplicação na identificação de preferências de usuários de modais do transporte urbano",
+    "authors": [
+      { "name": "Kizzy F. T. F. Reis", "me": true },
+      { "name": "Renato Rocha Souza", "me": false }
+    ],
+    "venue": "M.Sc. Thesis in Mathematical Modeling — EMAp / Fundação Getulio Vargas (FGV)",
+    "award": null,
+    "abstract": "Computational modelling of isochrone curves using implicit function theory and discrete-choice utility models (McFadden & Domencich) to analyze urban transport mode preferences, accompanied by a proof-of-concept mobile app.",
+    "links": [],
+    "bibtex": "@mastersthesis{reis2017isochrones,\n  title={Reconstru{\\c{c}}{\\~a}o de curvas is{\\'o}cronas e sua aplica{\\c{c}}{\\~a}o na identifica{\\c{c}}{\\~a}o de prefer{\\^e}ncias de usu{\\'a}rios de modais do transporte urbano},\n  author={Reis, Kizzy F. T. F.},\n  school={Funda{\\c{c}}{\\~a}o Getulio Vargas (EMAp/FGV)},\n  year={2017}\n}"
+  }
+]

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auditing Query Fan-Out from the Outside: What LLM APIs Hide About Web Search — Kizzy Terra</title>
+  <meta name="description" content="When a web-search-enabled LLM answers a question, it quietly rewrites the user&#x27;s prompt into derived queries. Here is what we learned auditing OpenAI, Anthropic, Google, and DeepSeek from the outside for US$22.61.">
+  <meta name="author" content="Kizzy Terra">
+  <meta property="og:title" content="Auditing Query Fan-Out from the Outside: What LLM APIs Hide About Web Search — Kizzy Terra">
+  <meta property="og:description" content="When a web-search-enabled LLM answers a question, it quietly rewrites the user&#x27;s prompt into derived queries. Here is what we learned auditing OpenAI, Anthropic, Google, and DeepSeek from the outside for US$22.61.">
+  <meta property="og:type" content="website">
+  <link rel="alternate" type="application/rss+xml" title="Kizzy Terra RSS Feed" href="/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="nav-brand" href="/">
+        <span>Kizzy Terra</span>
+        <span class="brand-badge">TIDD • PUC-SP</span>
+      </a>
+      <div class="nav-right">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a class="nav-link" href="/">About</a></li>
+          <li><a class="nav-link" href="/publications/">Publications</a></li>
+          <li><a class="nav-link" href="/teaching/">Teaching</a></li>
+          <li><a class="nav-link" href="/media/">Media</a></li>
+          <li><a class="nav-link is-active" href="/blog/">Blog</a></li>
+          <li><a class="nav-link" href="/news/">News</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button type="button" class="icon-btn" id="theme-toggle-btn" aria-label="Toggle color theme">
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <button type="button" class="icon-btn nav-toggle-btn" id="nav-toggle-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+<article class="prose-article">
+  <div class="page-header">
+    <div class="blog-meta">
+      <a href="/blog/">&larr; Back to blog</a>
+      <span>&middot;</span>
+      <span>2026-11-20</span>
+      <span class="mono-pill">4 min read</span>
+      <span class="mono-pill">EN</span>
+    </div>
+    <h1>Auditing Query Fan-Out from the Outside: What LLM APIs Hide About Web Search</h1>
+    <div class="tag-row"><span class="tag-pill">#algorithmic-auditing</span><span class="tag-pill">#llm-search</span><span class="tag-pill">#transparency</span><span class="tag-pill">#portuguese</span></div>
+  </div>
+  <div class="prose-body">
+    <p>When you ask a modern language model a question with web search enabled, it rarely searches for what you actually wrote. Instead, the model decides whether to search at all, formulates its own <strong>derived queries</strong> (<em>query fan-out</em>), retrieves documents, selects a subset of sources, and returns a single cohesive synthesis.</p>
+<p>Most of this intermediate pipeline is invisible to users—and often undocumented in public APIs.</p>
+<h2>Auditing without provider agreements</h2>
+<p>In my doctoral research at PUC-SP (TIDD), we developed a seven-principle methodology to audit <em>query fan-out</em> strictly from the outside through providers&#x27; public, paid APIs. Rather than relying on proprietary access or scraping web UIs, we sent <strong>960 paired API calls</strong> to four commercial systems (OpenAI, Anthropic, Google, and DeepSeek) across 12 topics drawn from Google&#x27;s Year in Search for Brazil, testing both <strong>Brazilian Portuguese and English</strong> prompts and simulated user origins in <strong>Brazil and the United States</strong>.</p>
+<p>The entire application cost <strong>US$22.61</strong> at list price—well within reach of independent researchers, journalists, and civil society organizations.</p>
+<h2>What we observed</h2>
+<ul>
+  <li><strong>Derived queries rarely match the prompt:</strong> Across 2,015 derived queries, only 9% matched the user&#x27;s literal prompt (and none in OpenAI&#x27;s system).</li>
+  <li><strong>Execution instability is high:</strong> Only 13% of derived queries reappeared verbatim across identical repeated calls, and the decision to search at all flipped in 18 of 192 combinations.</li>
+  <li><strong>Each provider relies on distinct source repertoires:</strong> Google retrieved 11% of its sources from its own video platform, while 11% of DeepSeek&#x27;s retrieved sources came from Chinese domains (nine in ten of them state media).</li>
+  <li><strong>Prompt language shifts behavior far more than declared origin:</strong> Prompting in Portuguese vs. English substantially reshaped both derived queries and <code>.br</code> source shares, while API observability varied widely—exposing between 3 and 9 of 13 process dimensions, with zero providers exposing how sources are selected.</li>
+</ul>
+<blockquote><p>Transparency about AI-mediated search cannot rest on provider declarations alone. It must be independently verifiable from the outside.</p></blockquote>
+<h2>Why this matters outside English</h2>
+<p>Most algorithmic audits focus exclusively on English prompts and US/European contexts. Studying Brazilian Portuguese alongside English shows how language choice—and uneven API observability—directly acts as an information gatekeeper. As we prepare subsequent experimental waves and release our code and corpus openly, we hope this framework helps journalists, regulators, and researchers inspect generative search systems in practice.</p>
+  </div>
+</article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div>&copy; 2026 Kizzy Terra &bull; All rights reserved.</div>
+        <div class="footer-note">Built with an explicit Python static site generator.</div>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/kizzyterra/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="http://bit.ly/pgdata1" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://pgdinamica.com/autores/kizzy-terra/" target="_blank" rel="noopener noreferrer">PG Dinâmica</a>
+        <a href="http://lattes.cnpq.br/7906158644378949" target="_blank" rel="noopener noreferrer">Lattes</a>
+        <a href="/feed.xml">RSS Feed</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

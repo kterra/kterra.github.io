@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 455" width="364" height="455" role="img" aria-label="Kizzy Terra monogram">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151715"/>
+      <stop offset="100%" stop-color="#1f2923"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3ddc84"/>
+      <stop offset="100%" stop-color="#e8c547"/>
+    </linearGradient>
+  </defs>
+  <rect width="364" height="455" fill="url(#bg)"/>
+  <circle cx="182" cy="195" r="92" fill="none" stroke="url(#ring)" stroke-width="3" opacity="0.85"/>
+  <text x="182" y="216" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="68" font-weight="800" letter-spacing="-2" fill="#e6ede6">KT</text>
+  <text x="182" y="340" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" font-weight="500" letter-spacing="2" fill="#3ddc84">KIZZY TERRA</text>
+  <text x="182" y="366" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#9aa89a">Replace with profile.jpg</text>
+</svg>
