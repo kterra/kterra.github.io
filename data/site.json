@@ -18,7 +18,7 @@
     "tagline": "Technical Researcher | Algorithmic Auditing & Computational Social Science",
     "affiliation": "PUC-SP (TIDD) • CAPES Fellow",
     "location": "Paris Area, France",
-    "avatar": "/static/img/avatar.svg",
+    "avatar": "/static/img/avatar.jpg",
     "avatar_alt": "Kizzy Terra portrait",
     "links": [
       { "label": "CV (PDF)", "href": "/static/files/CV_Kizzy_Terra.pdf", "icon": "file", "external": false },
