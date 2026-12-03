@@ -10,7 +10,7 @@
     "award": "PhD Qualification Exam (PUC-SP)",
     "abstract": "When a web-search-enabled LLM answers a question, it formulates derived queries hidden from the user. We propose a seven-principle approach for the external audit of query fan-out through public APIs and apply it across 960 paired calls to OpenAI, Anthropic, Google, and DeepSeek in Brazilian Portuguese and English (BR vs. US simulated user origin). Only 9% of 2,015 derived queries match the user's literal prompt; observability is uneven (3 to 9 of 13 dimensions exposed); and the full audit cost US$22.61 with no provider agreements.",
     "links": [
-      { "label": "Preprint (arXiv pending)", "href": "#" }
+      { "label": "Preprint (PDF)", "href": "/static/files/Terra_Cortiz_2026_Auditing_Query_Fan_Out.pdf" }
     ],
     "bibtex": "@misc{terra2026fanout,\n  title={Auditing Query Fan-Out from the Outside: Derived Queries, Sources, and Observability in Four Web-Search-Enabled LLM APIs},\n  author={Terra, Kizzy and Cortiz, Diogo},\n  year={2026},\n  note={Doctoral technical report, TIDD, PUC-SP (Qualification Examination, November 2026)}\n}"
   },
