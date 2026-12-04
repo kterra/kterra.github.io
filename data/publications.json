@@ -19,10 +19,6 @@
       {
         "label": "arXiv:2612.03698",
         "href": "https://arxiv.org/abs/2612.03698"
-      },
-      {
-        "label": "Preprint (PDF)",
-        "href": "/static/files/Terra_Cortiz_2026_Auditing_Query_Fan_Out.pdf"
       }
     ],
     "bibtex": "@misc{terra2026fanout,\n  title={An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs},\n  author={Terra, Kizzy and Cortiz, Diogo},\n  year={2026},\n  eprint={2612.03698},\n  archivePrefix={arXiv},\n  primaryClass={cs.IR},\n  url={https://arxiv.org/abs/2612.03698},\n  note={arXiv:2612.03698v1, December 2026}\n}"
