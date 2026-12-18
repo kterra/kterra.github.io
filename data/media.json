@@ -6,7 +6,8 @@
     "title": "Fórum da RNP discutirá soberania digital, IA e infraestrutura em Brasília",
     "summary": "Coverage of the RNP Forum program featuring Kizzy Terra on digital sovereignty, artificial intelligence, and public digital infrastructure.",
     "url": "https://telesintese.com.br/forum-da-rnp-discutira-soberania-digital-ia-e-infraestrutura-em-brasilia/",
-    "duration": null
+    "duration": null,
+    "section": "press"
   },
   {
     "type": "MENTION",
@@ -15,7 +16,8 @@
     "title": "Fast Indica: Kizzy Terra prova que IA e ciência de dados cabem em linguagem acessível",
     "summary": "Editorial highlight on Kizzy Terra's work making artificial intelligence and data science rigorous yet accessible to wide audiences.",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7461148434658680832/",
-    "duration": null
+    "duration": null,
+    "section": "press"
   },
   {
     "type": "MENTION",
@@ -24,7 +26,8 @@
     "title": "Referência em ciência de dados no país, Kizzy Terra é finalista do Prêmio YouTube Educação Digital",
     "summary": "News feature on her nomination as finalist for the YouTube Digital Education Award.",
     "url": "https://diariogaucho.clicrbs.com.br/dia-a-dia/noticia/2026/05/referencia-em-ciencia-de-dados-no-pais-kizzy-terra-e-finalista-do-premio-youtube-educacao-digital-cmp67vx4501z1013x7xrlp6kc.html",
-    "duration": null
+    "duration": null,
+    "section": "press"
   },
   {
     "type": "PODCAST",
@@ -33,7 +36,8 @@
     "title": "Kizzy Terra: inteligência artificial e o futuro do trabalho",
     "summary": "Podcast interview discussing artificial intelligence, algorithmic transformation, skills, and the future of work.",
     "url": "https://gamarevista.uol.com.br/podcast/podcast-da-semana/kizzy-terra-ia-e-o/",
-    "duration": null
+    "duration": null,
+    "section": "press"
   },
   {
     "type": "ARTICLE",
@@ -42,7 +46,8 @@
     "title": "Programação Dinâmica na edição de novembro da Revista piauí",
     "summary": "Feature in Revista piauí highlighting Programação Dinâmica's role in Brazilian public-interest technology and data literacy.",
     "url": "https://pgdinamica.com/blog/estamos-na-edicao-do-mes-da-revista-piaui/",
-    "duration": null
+    "duration": null,
+    "section": "press"
   },
   {
     "type": "PANEL",
@@ -51,7 +56,8 @@
     "title": "Regulating Artificial Intelligence: Brazil between Sovereignty and Rights",
     "summary": "Panelist at the University of Oxford alongside Justice Luís Roberto Barroso (then-President of Brazil's Supreme Federal Court), examining AI regulation, rights, and research.",
     "url": "https://youtu.be/yfP30_zqNEc",
-    "duration": "VIDEO"
+    "duration": "VIDEO",
+    "section": "other"
   },
   {
     "type": "PANEL",
@@ -60,7 +66,8 @@
     "title": "IA em Educação e Cultura: Soluções possíveis",
     "summary": "Invited speaker discussing artificial intelligence, education, and cultural impact.",
     "url": "https://youtu.be/adT-Rf1grTQ",
-    "duration": "VIDEO"
+    "duration": "VIDEO",
+    "section": "other"
   },
   {
     "type": "PODCAST",
@@ -69,16 +76,18 @@
     "title": "Ética, futuro do trabalho e ciência de dados",
     "summary": "Long-form conversation on AI ethics, data science careers, and algorithmic impact.",
     "url": "https://youtu.be/rfVQmiOUdWw",
-    "duration": "VIDEO"
+    "duration": "VIDEO",
+    "section": "other"
   },
   {
     "type": "PODCAST",
     "source": "Substantivo Feminino",
-    "date": "2025",
+    "date": "Dec 2025",
     "title": "Inteligência Artificial: gênero, oportunidades e desafios",
     "summary": "Roundtable examining gender equity, opportunities, and structural challenges in AI.",
     "url": "https://youtu.be/RKVQSwso24Q",
-    "duration": "VIDEO"
+    "duration": "VIDEO",
+    "section": "other"
   },
   {
     "type": "INTERVIEW",
@@ -87,7 +96,8 @@
     "title": "Live Interview with Dr. Abeba Birhane on Algorithmic Accountability & AI Ethics",
     "summary": "Conducted a live interview with Dr. Abeba Birhane (AI Accountability Lab / Mozilla Senior Fellow) on algorithmic harms, datasets, and holding AI systems accountable.",
     "url": "https://www.youtube.com/live/T0gIVcax5rk",
-    "duration": "LIVE"
+    "duration": "LIVE",
+    "section": "other"
   },
   {
     "type": "ARTICLE",
@@ -96,7 +106,8 @@
     "title": "A trajetória de Kizzy Terra, uma das maiores cientistas de dados do país",
     "summary": "Profile covering Kizzy Terra's academic and professional journey from IME and FGV to data science outreach and doctoral research.",
     "url": "https://claudia.abril.com.br/inovacao/kizzy-terra-cientista-de-dados-trajetoria-revista-claudia-novembro-2024/",
-    "duration": null
+    "duration": null,
+    "section": "press"
   },
   {
     "type": "TALK",
@@ -105,6 +116,37 @@
     "title": "Vieses e Inteligência Artificial",
     "summary": "Talk on algorithmic bias, data quality, and socio-technical responsibility in AI product design.",
     "url": "https://youtu.be/00rJPgQkLdM",
-    "duration": "VIDEO"
+    "duration": "VIDEO",
+    "section": "other"
+  },
+  {
+    "type": "GUEST",
+    "source": "Pizza de Dados",
+    "date": "Oct 2021",
+    "title": "Episódio 039: Pizza dinâmica",
+    "summary": null,
+    "url": "https://youtu.be/0MB-RDAl7a8",
+    "duration": "VIDEO",
+    "section": "youtube"
+  },
+  {
+    "type": "GUEST",
+    "source": "Bruno Germano — Stack Talk",
+    "date": "Oct 2020",
+    "title": "Stack Talk com Kizzy e Halison do @pgdinamica",
+    "summary": null,
+    "url": "https://youtu.be/NZ4KluZMEoU",
+    "duration": "VIDEO",
+    "section": "youtube"
+  },
+  {
+    "type": "GUEST",
+    "source": "Física e Afins",
+    "date": "Aug 2020",
+    "title": "PROGRAMAÇÃO PARA TODOS ft. Programação Dinâmica",
+    "summary": null,
+    "url": "https://youtu.be/hpsbLoZkLPI",
+    "duration": "VIDEO",
+    "section": "youtube"
   }
 ]

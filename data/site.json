@@ -9,6 +9,7 @@
     { "label": "About", "href": "/", "id": "about" },
     { "label": "Publications", "href": "/publications/", "id": "publications" },
     { "label": "Teaching", "href": "/teaching/", "id": "teaching" },
+    { "label": "Talks", "href": "/talks/", "id": "talks" },
     { "label": "Media", "href": "/media/", "id": "media" },
     { "label": "Blog", "href": "/blog/", "id": "blog" },
     { "label": "News", "href": "/news/", "id": "news" }
@@ -56,6 +57,7 @@
     { "label": "YouTube", "href": "http://bit.ly/pgdata1" },
     { "label": "PG Dinâmica", "href": "https://pgdinamica.com/autores/kizzy-terra/" },
     { "label": "Lattes", "href": "http://lattes.cnpq.br/7906158644378949" },
+    { "label": "GitHub", "href": "https://github.com/kterra" },
     { "label": "RSS Feed", "href": "/feed.xml" },
     { "label": "Sitemap", "href": "/sitemap.xml" }
   ]

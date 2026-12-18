@@ -1,19 +1,11 @@
 [
   {
     "year": 2026,
-    "title": "Python for Data — Intermediate Training Cycle 15",
+    "title": "Python for Data — Intermediate Training (Cycles 14 & 15)",
     "role": "Instructor",
     "institution": "PretaLab",
-    "period": "2026",
-    "description": "Applied Python data-analysis training cohort designed to expand access and career readiness for Black women entering technology and data roles."
-  },
-  {
-    "year": 2025,
-    "title": "Python for Data — Intermediate Training Cycle 14",
-    "role": "Instructor",
-    "institution": "PretaLab",
-    "period": "2025",
-    "description": "Hands-on instruction in data manipulation, exploratory analysis, and Python workflows for Black women transitioning into data science."
+    "period": "2025 – 2026",
+    "description": "Instructor for Black women entering data science."
   },
   {
     "year": 2025,
@@ -32,12 +24,12 @@
     "description": "Co-designed and taught graduate-level data visualization and Python coursework for journalists and data practitioners, and advised the investigative capstone monograph \"Brumadinho 4 anos depois\" (2022)."
   },
   {
-    "year": 2022,
-    "title": "SQL for Data Analysis & Python Data Analysis",
+    "year": 2019,
+    "title": "Online Courses in SQL, Data Analysis, Machine Learning & Visualization",
     "role": "Co-Founder & Lead Instructor",
     "institution": "Programação Dinâmica",
     "period": "2019 – Present",
-    "description": "Created open-access and cohort-based courses in SQL (with interactive Lab SQL exercises), Python for data analysis, machine learning, and data visualization, reaching millions of learners across Brazil."
+    "description": "Created and taught online courses: SQL para Análise de Dados (SQL for Data Analysis), Análise de Dados em Python (Data Analysis in Python), Introdução ao Aprendizado de Máquina (Introduction to Machine Learning), and Mãos à obra: Visualização de Dados (Hands-On Data Visualization). Includes interactive Lab SQL exercises."
   },
   {
     "year": 2016,

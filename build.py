@@ -354,6 +354,7 @@ def build_publications(publications: list[dict]) -> str:
     return f"""<div class="page-header">
   <h1>Publications &amp; Preprints</h1>
   <p class="page-subtitle">Peer-reviewed articles, doctoral technical reports, book chapters, and graduate thesis.</p>
+  <p class="page-subtitle"><em>Note: Earlier academic works were published under previous family names: Kizzy F. T. F. Paz (2021) and Kizzy F. T. F. Reis (2017).</em></p>
 </div>
 {''.join(sections)}"""
 
@@ -395,29 +396,90 @@ def build_teaching(teaching: list[dict]) -> str:
 {''.join(sections)}"""
 
 
+def month_key(date: str) -> tuple[int, int]:
+    """Sort key for dates such as "Jun 2026" or "2024"."""
+    months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+    parts = date.split()
+    return int(parts[-1]), months.index(parts[0]) + 1 if len(parts) == 2 else 0
+
+
 def build_media(media: list[dict]) -> str:
-    cards = []
-    for item in media:
-        dur = f'<span class="media-duration">{esc(item["duration"])}</span>' if item.get("duration") else ""
-        cards.append(
-            f"""<article class="media-card">
+    sections = []
+    for key, heading in (
+        ("press", "Press"),
+        ("youtube", "YouTube Guest Appearances"),
+        ("other", "Panels, Podcasts &amp; Video Interviews"),
+    ):
+        cards = []
+        items = [item for item in media if item["section"] == key]
+        for item in sorted(items, key=lambda i: month_key(i["date"]), reverse=True):
+            dur = f'<span class="media-duration">{esc(item["duration"])}</span>' if item.get("duration") else ""
+            summary = f'<p class="media-summary">{esc(item["summary"])}</p>' if item.get("summary") else ""
+            cards.append(
+                f"""<article class="media-card">
   <div class="media-top-badges">
     <span class="media-type-badge">{esc(item['type'])}</span>
     {dur}
   </div>
   <div class="media-source">{esc(item['source'])} &middot; {esc(item['date'])}</div>
-  <h2 class="media-title">{esc(item['title'])}</h2>
-  <p class="media-summary">{esc(item['summary'])}</p>
+  <h3 class="media-title">{esc(item['title'])}</h3>
+  {summary}
   <a class="media-link" href="{esc(item['url'])}" target="_blank" rel="noopener noreferrer">Open resource &nearr;</a>
 </article>"""
+            )
+        sections.append(
+            f"""<section class="year-group">
+  <h2 class="year-heading">{heading}</h2>
+  <div class="media-grid">
+    {''.join(cards)}
+  </div>
+</section>"""
         )
     return f"""<div class="page-header">
   <h1>Media, Panels &amp; Interviews</h1>
   <p class="page-subtitle">Selected policy panels, researcher interviews, press features, and podcasts.</p>
 </div>
-<div class="media-grid">
-  {''.join(cards)}
-</div>"""
+{''.join(sections)}"""
+
+
+def build_talks(talks: list[dict]) -> str:
+    sections = []
+    for key, heading in (("policy", "Policy Panels"), ("talk", "Talks &amp; Keynotes")):
+        cards = []
+        items = [item for item in talks if item["section"] == key]
+        for item in sorted(items, key=lambda i: i["year"], reverse=True):
+            meta = " &middot; ".join(
+                f"<span>{esc(v)}</span>" for v in (item["event"], item["location"]) if v
+            )
+            video = (
+                f' <a class="media-link" href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer">Video &nearr;</a>'
+                if item.get("url")
+                else ""
+            )
+            cards.append(
+                f"""<article class="teaching-card">
+  <div class="teaching-top">
+    <h3 class="teaching-title">{esc(item['title'])}</h3>
+    <span class="teaching-period">{esc(item['date'])}</span>
+  </div>
+  <div class="teaching-meta">
+    {meta}{video}
+  </div>
+</article>"""
+            )
+        sections.append(
+            f"""<section class="year-group">
+  <h2 class="year-heading">{heading}</h2>
+  <div class="teaching-list">
+    {''.join(cards)}
+  </div>
+</section>"""
+        )
+    return f"""<div class="page-header">
+  <h1>Talks &amp; Policy Panels</h1>
+  <p class="page-subtitle">Invited talks, keynotes, and public policy panels.</p>
+</div>
+{''.join(sections)}"""
 
 
 def build_blog_index(posts: list[dict]) -> str:
@@ -484,7 +546,7 @@ def write_page(rel_path: str, content: str) -> None:
 
 def build_sitemap(site: dict, posts: list[dict]) -> str:
     base = site["site_url"].rstrip("/")
-    urls = ["/", "/publications/", "/teaching/", "/media/", "/blog/", "/news/"] + [
+    urls = ["/", "/publications/", "/teaching/", "/talks/", "/media/", "/blog/", "/news/"] + [
         f"/blog/{p['slug']}/" for p in posts
     ]
     entries = "\n".join(f"  <url><loc>{esc(base + u)}</loc></url>" for u in urls)
@@ -527,6 +589,7 @@ def main() -> None:
     publications = load_json("publications.json")
     teaching = load_json("teaching.json")
     media = load_json("media.json")
+    talks = load_json("talks.json")
     news = load_json("news.json")
     posts = parse_blog_posts()
 
@@ -547,6 +610,10 @@ def main() -> None:
     write_page(
         "teaching/index.html",
         render_shell(site, "teaching", f"Teaching — {site['title']}", site["description"], build_teaching(teaching)),
+    )
+    write_page(
+        "talks/index.html",
+        render_shell(site, "talks", f"Talks & Policy Panels — {site['title']}", site["description"], build_talks(talks)),
     )
     write_page(
         "media/index.html",
