@@ -81,6 +81,24 @@
     "url": null
   },
   {
+    "year": 2026,
+    "date": "2026",
+    "section": "talk",
+    "event": "7th AI Congress, PUC-SP",
+    "title": "Oral Presentation: “Podem as máquinas perguntar? Caracterizando Query Fan-Out em modelos de linguagem com busca em tempo real e o efeito da língua do enunciado sobre consultas e fontes”",
+    "location": "São Paulo, Brazil",
+    "url": null
+  },
+  {
+    "year": 2025,
+    "date": "2025",
+    "section": "talk",
+    "event": "6th AI Congress & 18th TIDD Conecte, PUC-SP",
+    "title": "Research Presentation and Poster: “Além da Codificação: O impacto da IA Generativa nas Competências Essenciais no Ensino Superior de Computação” (with Diogo Cortiz)",
+    "location": "São Paulo, Brazil",
+    "url": "https://www.youtube.com/live/CBNyGA27Cng?t=2222"
+  },
+  {
     "year": 2025,
     "date": "2025",
     "section": "talk",
