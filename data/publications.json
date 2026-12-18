@@ -32,7 +32,7 @@
         "me": false
       },
       {
-        "name": "Júlia Oliveira",
+        "name": "Jefferson Oliveira",
         "me": false
       },
       {
@@ -40,11 +40,11 @@
         "me": true
       }
     ],
-    "venue": "Revista da ABPI (Associação Brasileira da Propriedade Intelectual), v. 1, pp. 7–16",
+    "venue": "Revista da ABPI (Associação Brasileira da Propriedade Intelectual), no. 187 (Nov/Dec 2023), pp. 7–16",
     "award": null,
     "abstract": "Peer-reviewed analysis of generative AI architectures, practical opportunities, and emerging authorship, copyright, and attribution challenges across synthetic media and language systems.",
     "links": [],
-    "bibtex": "@article{cortiz2023iagenerativa,\n  title={IA Generativa: t{\\'e}cnicas, oportunidades e os desafios de autoria},\n  author={Cortiz, Diogo and Oliveira, J{\\'u}lia and Terra, Kizzy},\n  journal={Revista da ABPI},\n  volume={1},\n  pages={7--16},\n  year={2023}\n}"
+    "bibtex": "@article{cortiz2023iagenerativa,\n  title={IA Generativa: t{\\'e}cnicas, oportunidades e os desafios de autoria},\n  author={Cortiz, Diogo and Oliveira, Jefferson and Terra, Kizzy},\n  journal={Revista da ABPI},\n  number={187},\n  pages={7--16},\n  year={2023}\n}"
   },
   {
     "year": 2023,
@@ -106,7 +106,7 @@
         "me": false
       }
     ],
-    "venue": "M.Sc. Thesis in Mathematical Modeling — EMAp / Fundação Getulio Vargas (FGV)",
+    "venue": "M.Sc. Thesis in Mathematical Modeling & Information Analysis — EMAp / Fundação Getulio Vargas (FGV)",
     "award": null,
     "abstract": "Computational modelling of isochrone curves using implicit function theory and discrete-choice utility models (McFadden & Domencich) to analyze urban transport mode preferences, accompanied by a proof-of-concept mobile app.",
     "links": [],
