@@ -171,16 +171,6 @@
   },
   {
     "type": "MENTION",
-    "source": "TechTudo",
-    "date": "Dec 2025",
-    "title": "Após a IA, é possível ainda ser criativo? Especialistas discutem o tema",
-    "summary": null,
-    "url": "https://www.techtudo.com.br/noticias/2025/12/apos-a-ia-e-possivel-ainda-ser-criativo-especialistas-discutem-o-tema-voices25.ghtml",
-    "duration": null,
-    "section": "press"
-  },
-  {
-    "type": "MENTION",
     "source": "Agência Sebrae",
     "date": "Dec 2025",
     "title": "Cerca de 5 mil pequenos negócios fazem imersão sobre inteligência artificial com o Sebrae",
@@ -341,16 +331,6 @@
   },
   {
     "type": "MENTION",
-    "source": "Porvir",
-    "date": "Dec 2021",
-    "title": "A matemática está em tudo e o metaverso é mais um exemplo disso",
-    "summary": null,
-    "url": "https://porvir.org/matematica-metaverso-dia-a-dia/",
-    "duration": null,
-    "section": "press"
-  },
-  {
-    "type": "MENTION",
     "source": "Nós, Mulheres da Periferia",
     "date": "Sep 2021",
     "title": "Kizzy Terra: precisamos de mais mulheres negras na tecnologia",
@@ -378,16 +358,6 @@
         "url": "https://mundonegro.inf.br/casal-de-engenheiros-vence-concurso-de-criadores-digitais-no-maior-evento-de-influencia-do-pais/"
       }
     ]
-  },
-  {
-    "type": "MENTION",
-    "source": "ICMC · USP",
-    "date": "Jul 2020",
-    "title": "Evento online discute como levar a ciência de dados para a sala de aula",
-    "summary": null,
-    "url": "https://icmc.usp.br/noticias/4992-evento-online-discute-como-levar-a-ciencia-de-dados-para-a-sala-de-aula",
-    "duration": null,
-    "section": "press"
   },
   {
     "type": "MENTION",
