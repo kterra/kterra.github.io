@@ -47,6 +47,34 @@
     "bibtex": "@article{cortiz2023iagenerativa,\n  title={IA Generativa: t{\\'e}cnicas, oportunidades e os desafios de autoria},\n  author={Cortiz, Diogo and Oliveira, J{\\'u}lia and Terra, Kizzy},\n  journal={Revista da ABPI},\n  volume={1},\n  pages={7--16},\n  year={2023}\n}"
   },
   {
+    "year": 2023,
+    "title": "Midjournal: a speculative design exercise on generative AI and everyday photographs",
+    "authors": [
+      {
+        "name": "Kizzy Terra",
+        "me": true
+      },
+      {
+        "name": "Bruno Sabino",
+        "me": false
+      }
+    ],
+    "venue": "Technical Report — TIDD / PUC-SP, August 2023 (revised December 2026)",
+    "award": null,
+    "abstract": "A speculative artifact built in June 2023 to imagine a future in which everyday photographs are automatically reinterpreted by generative AI: a Telegram chatbot receives a photo, asks Midjourney for a text description, generates a new image from it, and returns the result to the user.",
+    "links": [
+      {
+        "label": "EN",
+        "href": "/static/files/midjournal-report-en.pdf"
+      },
+      {
+        "label": "PT",
+        "href": "/static/files/midjournal-relatorio-pt.pdf"
+      }
+    ],
+    "bibtex": "@techreport{terra2023midjournal,\n  title={Midjournal: a speculative design exercise on generative AI and everyday photographs},\n  author={Terra, Kizzy and Sabino, Bruno},\n  institution={TIDD, Pontif{\\'i}cia Universidade Cat{\\'o}lica de S{\\~a}o Paulo (PUC-SP)},\n  year={2023},\n  note={Revised December 2026}\n}"
+  },
+  {
     "year": 2021,
     "title": "Navegando nas redes sociais & A dimensão digital do mundo e suas linguagens (Book Chapters)",
     "authors": [
@@ -83,5 +111,29 @@
     "abstract": "Computational modelling of isochrone curves using implicit function theory and discrete-choice utility models (McFadden & Domencich) to analyze urban transport mode preferences, accompanied by a proof-of-concept mobile app.",
     "links": [],
     "bibtex": "@mastersthesis{reis2017isochrones,\n  title={Reconstru{\\c{c}}{\\~a}o de curvas is{\\'o}cronas e sua aplica{\\c{c}}{\\~a}o na identifica{\\c{c}}{\\~a}o de prefer{\\^e}ncias de usu{\\'a}rios de modais do transporte urbano},\n  author={Reis, Kizzy F. T. F.},\n  school={Funda{\\c{c}}{\\~a}o Getulio Vargas (EMAp/FGV)},\n  year={2017}\n}"
+  },
+  {
+    "year": 2012,
+    "title": "Análise de Software Malicioso (Malware) para o combate de vírus, worms e variantes",
+    "authors": [
+      {
+        "name": "Kizzy F. T. F. Reis",
+        "me": true
+      }
+    ],
+    "venue": "PIBITI/CNPq Final Report — Instituto Militar de Engenharia (IME, SE/8), Rio de Janeiro, August 2012. Advisor: Claudio Gomes de Mello",
+    "award": null,
+    "abstract": "Static malware analysis of Windows executables (.exe and .dll, PE format), resulting in a reverse-engineering tool that extracts file attributes and flags suspicious ones. The poster was presented at the XIII Encontro de Iniciação Científica do IME.",
+    "links": [
+      {
+        "label": "Report (PDF)",
+        "href": "/static/files/pibiti-relatorio-final-2012.pdf"
+      },
+      {
+        "label": "Poster (PDF)",
+        "href": "/static/files/poster_kizzy_se8.pdf"
+      }
+    ],
+    "bibtex": "@techreport{reis2012malware,\n  title={An{\\'a}lise de Software Malicioso (Malware) para o combate de v{\\'i}rus, worms e variantes},\n  author={Reis, Kizzy F. T. F.},\n  institution={Instituto Militar de Engenharia (IME)},\n  type={Relat{\\'o}rio Final PIBITI/CNPq},\n  address={Rio de Janeiro},\n  month=aug,\n  year={2012}\n}"
   }
 ]
