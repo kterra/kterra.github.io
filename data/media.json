@@ -148,5 +148,305 @@
     "url": "https://youtu.be/hpsbLoZkLPI",
     "duration": "VIDEO",
     "section": "youtube"
+  },
+  {
+    "type": "MENTION",
+    "source": "RNP",
+    "date": "Jun 2026",
+    "title": "Educação e pensamento crítico são essenciais na era da inteligência artificial — Fórum RNP 2026",
+    "summary": null,
+    "url": "https://www.rnp.br/2026/06/25/forum-rnp-2026-educacao-e-pensamento-critico-sao-essenciais-na-era-da-inteligencia-artificial/",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "MCTI · gov.br",
+    "date": "Jun 2026",
+    "title": "Soberania digital e impactos da IA na sociedade em debate no Fórum RNP 2026",
+    "summary": null,
+    "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/06/soberania-digital-e-impactos-da-ia-na-sociedade-estarao-em-debate-no-forum-rnp-2026",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "TechTudo",
+    "date": "Dec 2025",
+    "title": "Após a IA, é possível ainda ser criativo? Especialistas discutem o tema",
+    "summary": null,
+    "url": "https://www.techtudo.com.br/noticias/2025/12/apos-a-ia-e-possivel-ainda-ser-criativo-especialistas-discutem-o-tema-voices25.ghtml",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "Agência Sebrae",
+    "date": "Dec 2025",
+    "title": "Cerca de 5 mil pequenos negócios fazem imersão sobre inteligência artificial com o Sebrae",
+    "summary": null,
+    "url": "https://agenciasebrae.com.br/inovacao-e-tecnologia/cerca-de-5-mil-pequenos-negocios-fazem-imersao-sobre-inteligencia-artificial-com-o-sebrae/",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "Redes Cordiais",
+    "date": "Nov 2025",
+    "title": "“Contas públicas, perfis abertos” and “No Clima Certo”",
+    "summary": null,
+    "url": null,
+    "duration": null,
+    "section": "press",
+    "links": [
+      {
+        "label": "Contas públicas",
+        "url": "https://www.redescordiais.org.br/atualidades/evento-contas-publicas"
+      },
+      {
+        "label": "No Clima Certo",
+        "url": "https://www.redescordiais.org.br/atualidades/curso-no-clima-certo"
+      }
+    ]
+  },
+  {
+    "type": "MENTION",
+    "source": "YouTube · Blog Oficial",
+    "date": "Oct 2025",
+    "title": "Relatório de Impacto do YouTube: 20 anos de criatividade e economia criativa no Brasil",
+    "summary": null,
+    "url": "https://blog.youtube/intl/pt-br/news-and-events/relatorio-impacto-yt2024/",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "CNN Brasil",
+    "date": "Oct 2025",
+    "title": "COP30: curso gratuito capacita professores para temas climáticos",
+    "summary": null,
+    "url": "https://www.cnnbrasil.com.br/educacao/cop-30-curso-gratuito-capacita-professores-para-temas-climaticos/",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "UOL Host",
+    "date": "Sep 2025",
+    "title": "Festival RME 2025: inspiração, networking e oportunidades para empreendedoras",
+    "summary": null,
+    "url": "https://uolhost.uol.com.br/blog/festival-rme-2025/",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "STF",
+    "date": "Jun 2025",
+    "title": "Presidente do STF fala sobre desinformação e inteligência artificial em eventos acadêmicos na Europa",
+    "summary": null,
+    "url": "https://noticias.stf.jus.br/postsnoticias/presidente-do-stf-fala-sobre-desinformacao-e-inteligencia-artificial-em-eventos-academicos-na-europa/",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "Poder360",
+    "date": "Jun 2025",
+    "title": "Coverage of Brazil Forum UK & Senate visit",
+    "summary": null,
+    "url": null,
+    "duration": null,
+    "section": "press",
+    "links": [
+      {
+        "label": "Senate visit",
+        "url": "https://www.poder360.com.br/poder-midia/influenciadores-visitam-o-senado-e-sao-recebidos-por-motta-e-alcolumbre/"
+      },
+      {
+        "label": "Barroso & creators",
+        "url": "https://www.poder360.com.br/poder-justica/barroso-pede-para-aparecer-em-canais-de-criadores-de-conteudo/"
+      }
+    ]
+  },
+  {
+    "type": "MENTION",
+    "source": "UOL Tilt",
+    "date": "Nov 2024",
+    "title": "Indústria da IA ficou rica com algo que ninguém pediu, diz estrela da IA",
+    "summary": null,
+    "url": "https://www.uol.com.br/tilt/colunas/helton-simoes-gomes/2024/11/07/industria-da-ai-ficou-rica-com-algo-que-ninguem-pediu-diz-estrela-da-ia.htm",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "Rede Mulher Empreendedora & g1 · Globo",
+    "date": "Apr 2024",
+    "title": "Cresça com o Google 2024",
+    "summary": null,
+    "url": null,
+    "duration": null,
+    "section": "press",
+    "links": [
+      {
+        "label": "RME",
+        "url": "https://rme.net.br/cresca-com-o-google-2024-leva-centenas-de-empreendedoras-para-falar-sobre-lideranca-feminina-na-era-digital/"
+      },
+      {
+        "label": "g1",
+        "url": "https://g1.globo.com/sp/sao-paulo/noticia/2024/04/03/google-tem-10-mil-vagas-para-curso-gratuito-sobre-inteligencia-artificial-para-mulheres-em-sp.ghtml"
+      }
+    ]
+  },
+  {
+    "type": "MENTION",
+    "source": "Mundo Negro",
+    "date": "Jun 2023",
+    "title": "5 influenciadores negros em TI para você conhecer",
+    "summary": null,
+    "url": "https://mundonegro.inf.br/5-influenciadores-negros-em-ti-para-voce-conhecer/",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "Mundo Negro",
+    "date": "Nov 2022",
+    "title": "Parem de ceder dados, alerta a especialista Kizzy Terra sobre a trend do aplicativo Lensa",
+    "summary": null,
+    "url": "https://mundonegro.inf.br/parem-de-ceder-dados-alerta-a-especialista-kizzy-terra-sobre-a-nova-trend-envolvendo-o-aplicativo-lensa/",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "Alura",
+    "date": "May 2022",
+    "title": "Influenciadoras: 5 mulheres de tecnologia para seguir",
+    "summary": null,
+    "url": null,
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "Startups.com.br",
+    "date": "Feb 2022",
+    "title": "Alforriah, de Kizzy Terra e Hallison Paz, avança com mentoria em ciência de dados e IA humanizada",
+    "summary": null,
+    "url": "https://startups.com.br/artigo/alforriah-de-kizzy-terra-e-allison-paz-avanca-com-mentoria-em-ciencia-de-dados-e-ia-humanizada/",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "Porvir",
+    "date": "Dec 2021",
+    "title": "A matemática está em tudo e o metaverso é mais um exemplo disso",
+    "summary": null,
+    "url": "https://porvir.org/matematica-metaverso-dia-a-dia/",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "Nós, Mulheres da Periferia",
+    "date": "Sep 2021",
+    "title": "Kizzy Terra: precisamos de mais mulheres negras na tecnologia",
+    "summary": null,
+    "url": "https://nosmulheresdaperiferia.com.br/kizzy-terra-precisamos-de-mais-mulheres-negras-na-tecnologia/",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "IMPA & Mundo Negro",
+    "date": "Sep 2020",
+    "title": "Coverage of YouTube NextUp / creators contest win",
+    "summary": null,
+    "url": null,
+    "duration": null,
+    "section": "press",
+    "links": [
+      {
+        "label": "IMPA",
+        "url": "https://impa.br/notices/doutorando-do-impa-tem-canal-premiado-em-competicao/"
+      },
+      {
+        "label": "Mundo Negro",
+        "url": "https://mundonegro.inf.br/casal-de-engenheiros-vence-concurso-de-criadores-digitais-no-maior-evento-de-influencia-do-pais/"
+      }
+    ]
+  },
+  {
+    "type": "MENTION",
+    "source": "ICMC · USP",
+    "date": "Jul 2020",
+    "title": "Evento online discute como levar a ciência de dados para a sala de aula",
+    "summary": null,
+    "url": "https://icmc.usp.br/noticias/4992-evento-online-discute-como-levar-a-ciencia-de-dados-para-a-sala-de-aula",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "MENTION",
+    "source": "GZH · Zero Hora",
+    "date": "Nov 2013",
+    "title": "Ex-aluna do Colégio Militar de Porto Alegre treina na mais prestigiada academia militar da América",
+    "summary": null,
+    "url": "https://gauchazh.clicrbs.com.br/geral/noticia/2013/11/ex-aluna-do-colegio-militar-de-porto-alegre-treina-na-mais-prestigiada-academia-militar-da-america-4326527.html",
+    "duration": null,
+    "section": "press"
+  },
+  {
+    "type": "PODCAST",
+    "source": "Bate-papo da Tecnologia Itaú — Tech, Talk & Tudo Junto",
+    "date": "2025",
+    "title": "Quando Design, Dados e Produto estão na mesma página",
+    "summary": null,
+    "url": null,
+    "duration": null,
+    "section": "other"
+  },
+  {
+    "type": "PODCAST",
+    "source": "Mesa Amarela #26 (PUCPR)",
+    "date": "2024",
+    "title": "A inteligência artificial vai roubar o nosso emprego?",
+    "summary": null,
+    "url": null,
+    "duration": null,
+    "section": "other",
+    "links": [
+      {
+        "label": "PUCPR",
+        "url": "https://sites.pucpr.br/podcasts/episodios/mesa-amarela-26-a-inteligencia-artificial-vai-roubar-o-nosso-emprego-com-kizzy-terra/"
+      },
+      {
+        "label": "YouTube",
+        "url": "https://youtu.be/p80us-nLGwk"
+      }
+    ]
+  },
+  {
+    "type": "PODCAST",
+    "source": "TecnoTalk",
+    "date": "2023",
+    "title": "TecnoTalk com Kizzy Terra e Bruno Sabino",
+    "summary": null,
+    "url": "https://youtu.be/XCHerL2AZLQ",
+    "duration": null,
+    "section": "other"
+  },
+  {
+    "type": "PODCAST",
+    "source": "Tem tempo para pergunta? (The Dev Conf)",
+    "date": "2023",
+    "title": "Ep #11 - Kizzy Terra — o impacto da educação na transformação",
+    "summary": null,
+    "url": "https://youtu.be/P7MAIEBP_zg",
+    "duration": null,
+    "section": "other"
   }
 ]

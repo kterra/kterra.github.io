@@ -415,6 +415,12 @@ def build_media(media: list[dict]) -> str:
         for item in sorted(items, key=lambda i: month_key(i["date"]), reverse=True):
             dur = f'<span class="media-duration">{esc(item["duration"])}</span>' if item.get("duration") else ""
             summary = f'<p class="media-summary">{esc(item["summary"])}</p>' if item.get("summary") else ""
+            links = item.get("links") or ([{"label": "Open resource", "url": item["url"]}] if item.get("url") else [])
+            link_html = " &nbsp; ".join(
+                f'<a class="media-link" href="{esc(l["url"])}" target="_blank" rel="noopener noreferrer">{esc(l["label"])} &nearr;</a>'
+                for l in links
+            )
+            link_html = f"<div>{link_html}</div>" if len(links) > 1 else link_html
             cards.append(
                 f"""<article class="media-card">
   <div class="media-top-badges">
@@ -424,7 +430,7 @@ def build_media(media: list[dict]) -> str:
   <div class="media-source">{esc(item['source'])} &middot; {esc(item['date'])}</div>
   <h3 class="media-title">{esc(item['title'])}</h3>
   {summary}
-  <a class="media-link" href="{esc(item['url'])}" target="_blank" rel="noopener noreferrer">Open resource &nearr;</a>
+  {link_html}
 </article>"""
             )
         sections.append(
